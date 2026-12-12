@@ -209,7 +209,7 @@
       "summary": "Master's thesis on the experimental investigation of grating properties in high-power DFB lasers, combining optical setup development, device characterization, and simulation to establish robust laser design rules.",
       "highlights": [
         "Design and build an automated free-space and fiber-based optical setup for the electro-optical characterization of laser devices",
-        "Develop data analysis pipelines to process, visualize, and validate key laser performance metrics",
+        "Interconnect lab instruments through software to enable remote control and operation of the setup",
         "Simulate DFB laser behavior and compare it with measurements to assess grating and epitaxial design variations"
       ],
       "logo": "img/logos/coherent.png"
@@ -304,7 +304,7 @@
     {
       "company": "Forum CentraleSupélec",
       "position": "Event & Quality Manager",
-      "website": "https://www.site.forum-cs.fr",
+      "website": "https://www.forum-cs.fr",
       "startDate": "2022-01-01",
       "endDate": "2024-01-01",
       "summary": "Managed partner-company relations and event logistics for a major business forum with 200+ exhibitors and a €1.3M turnover, while handling quality management through the annual audit and ISO compliance. Developed automation algorithms to streamline repetitive tasks and improve team efficiency.",
